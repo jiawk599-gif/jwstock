@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 部署后请把 yourname 替换为你的 GitHub 用户名（或绑定自己的域名）
+Sitemap: https://yourname.github.io/jwstock/sitemap.xml

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>页面不存在 · JW STOCK</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #0B0B0C; color: #F3F1EB; font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; text-align: center; }
+    .mark { width: 56px; height: 56px; margin: 0 auto 20px; border-radius: 16px; background: #F3F1EB; color: #0C0C0D; display: grid; place-items: center; font-family: "Arial Black", Arial, sans-serif; font-size: 19px; }
+    h1 { margin: 0 0 10px; font-size: 34px; letter-spacing: -.02em; }
+    p { margin: 0 0 24px; color: rgba(243, 241, 235, .6); font-size: 15px; }
+    a { display: inline-block; padding: 13px 26px; border-radius: 999px; background: #07C160; color: #04220F; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="mark">JW</div>
+    <h1>404 · 页面走丢了</h1>
+    <p>This page doesn't exist. 返回首页查看现货货盘。</p>
+    <a id="home" href="./">回到首页 / Back to home</a>
+  </div>
+  <script>
+    (function () {
+      var parts = location.pathname.split("/");
+      parts.pop();
+      document.getElementById("home").setAttribute("href", parts.join("/") + "/");
+    })();
+  </script>
+</body>
+</html>
