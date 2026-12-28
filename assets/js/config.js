@@ -14,7 +14,7 @@ window.SITE_CONFIG = {
   whatsappNumber: "8617327089436",
 
   /* 4) 站点正式地址（部署后填）：影响分享卡片、结构化数据和 sitemap 的绝对链接 */
-  siteUrl: "https://yourname.github.io/jwstock/",
+  siteUrl: "https://jiawk599-gif.github.io/jwstock/",
 
   /* 5) 默认语言：zh 或 en（访客切换后会记住选择） */
   defaultLang: "zh"
