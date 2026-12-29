@@ -13,7 +13,7 @@
       meta_title: "JW STOCK · 广州奢潮尾单批发 | 高版本复刻 · 全球海运可追踪",
       meta_desc: "广州源头工厂库存尾单与高版本复刻货源：Chrome Hearts、AMIRI、BAPE、Carhartt、Balenciaga 等潮牌服饰，以及 Hermès、Chanel、LV、Dior、Prada 等大牌箱包配饰。200 件起批，整批 / 混批走货，全球可发，微信每日更新库存实拍。",
       brand_sub: "广州奢潮尾单 · 全球批发",
-      nav_catalog: "现货货源", nav_bags: "奢品箱包", nav_process: "批发流程", nav_shipping: "全球物流", nav_faq: "常见问题",
+      nav_all: "全部现货", nav_catalog: "现货货源", nav_bags: "奢品箱包", nav_process: "批发流程", nav_shipping: "全球物流", nav_faq: "常见问题",
       cta_wechat: "微信咨询",
       ticker: ["广州工厂库存尾单", "高版本复刻现货", "大牌箱包 · 配饰每日上新", "200 件起批 · 整批混批", "全球海运 · 全程追踪", "加微信看实拍库存"],
       hero_eyebrow: "GUANGZHOU · FACTORY STOCK · WORLDWIDE SHIPPING",
@@ -29,10 +29,10 @@
       sticker_top: "工厂实拍", sticker_bottom: "NO FILTER",
 
       cat_label: "现货目录", cat_title: "本期现货货盘",
-      cat_note: "全部为手机实拍，点开可看细节图。库存实时变动，款号、尺码、价格以微信确认为准。",
+      cat_note: "全部为手机实拍，点卡片进入详情页看全部实拍与批发说明。库存实时变动，款号、尺码、价格以微信确认为准。",
       filter_all: "全部", filter_tshirts: "短袖 T 恤", filter_hoodies: "卫衣", filter_outerwear: "外套 / 套装", filter_pants: "裤装", filter_bags: "奢品箱包",
       card_qty: "现货 {n} 件", card_photos: "{n} 张实拍", card_sizes: "尺码 {s}", card_sizes_ask: "尺码咨询",
-      card_view: "查看实拍与细节", card_aria: "查看「{title}」的实拍图", tag_flex: "200 件起批",
+      card_view: "查看详情与实拍", card_aria: "查看「{title}」的详情与实拍", tag_flex: "200 件起批",
 
       bags_label: "箱包 · 配饰",
       bags_title: "大牌箱包与衍生品库存",
@@ -42,7 +42,7 @@
       bags_brand_note: "每日上新",
       bags_card_title: "大牌箱包 · 配饰",
       bags_card_tag1: "包袋 · 腰带 · 首饰", bags_card_tag2: "每日上新",
-      bags_card_foot: "加微信看库存",
+      bags_card_foot: "查看详情与库存",
       bags_card_chip: "朋友圈每日上新",
       bags_cover_foot: "每日上新",
       bags_card_words: ["HERMÈS", "CHANEL", "LV", "DIOR", "PRADA", "GUCCI", "FENDI"],
@@ -113,7 +113,7 @@
       meta_title: "JW STOCK · Guangzhou Factory-Stock Wholesale | High-Tier Streetwear & Luxury Bags",
       meta_desc: "Guangzhou factory overstock and high-tier replica wholesale: Chrome Hearts, AMIRI, BAPE, Carhartt, Balenciaga apparel plus Hermès, Chanel, LV, Dior and Prada bags & accessories. MOQ 200 pcs, bulk or mixed orders, worldwide shipping with tracking. Daily stock photos on WeChat.",
       brand_sub: "Guangzhou Stock · Worldwide Wholesale",
-      nav_catalog: "Catalog", nav_bags: "Luxury Bags", nav_process: "How to Order", nav_shipping: "Shipping", nav_faq: "FAQ",
+      nav_all: "All Products", nav_catalog: "Catalog", nav_bags: "Luxury Bags", nav_process: "How to Order", nav_shipping: "Shipping", nav_faq: "FAQ",
       cta_wechat: "WeChat",
       ticker: ["Guangzhou factory overstock", "High-tier replica stock", "Luxury bags & accessories daily", "MOQ 200 pcs · Bulk & mixed orders", "Worldwide sea freight · Tracked", "Daily stock photos on WeChat"],
       hero_eyebrow: "GUANGZHOU · FACTORY STOCK · WORLDWIDE SHIPPING",
@@ -129,10 +129,10 @@
       sticker_top: "REAL PHOTOS", sticker_bottom: "NO FILTER",
 
       cat_label: "CATALOG", cat_title: "Current stock",
-      cat_note: "Every photo is shot in our warehouse — tap a card for close-ups. Stock moves fast; confirm styles, sizes and pricing on WeChat.",
+      cat_note: "Every photo is shot in our warehouse — tap a card to open the full product page with all photos, sizes and wholesale terms. Stock moves fast; confirm styles, sizes and pricing on WeChat.",
       filter_all: "All", filter_tshirts: "T-Shirts", filter_hoodies: "Hoodies", filter_outerwear: "Outerwear / Sets", filter_pants: "Bottoms", filter_bags: "Luxury Bags",
       card_qty: "{n} pcs in stock", card_photos: "{n} photos", card_sizes: "Sizes {s}", card_sizes_ask: "Sizes on request",
-      card_view: "View photos & details", card_aria: "View photos of “{title}”", tag_flex: "MOQ 200 pcs",
+      card_view: "View details & photos", card_aria: "View details and photos of “{title}”", tag_flex: "MOQ 200 pcs",
 
       bags_label: "BAGS · ACCESSORIES",
       bags_title: "Luxury bags & accessories in stock",
@@ -142,7 +142,7 @@
       bags_brand_note: "Daily drops",
       bags_card_title: "Luxury Bags · Accessories",
       bags_card_tag1: "Bags · Belts · Jewellery", bags_card_tag2: "Daily drops",
-      bags_card_foot: "See stock on WeChat",
+      bags_card_foot: "View details & stock list",
       bags_card_chip: "Daily on Moments",
       bags_cover_foot: "Daily drops",
       bags_card_words: ["HERMÈS", "CHANEL", "LV", "DIOR", "PRADA", "GUCCI", "FENDI"],
@@ -418,7 +418,7 @@
     var t = p[state.lang], d = L();
     var sizes = p.sizes || d.card_sizes_ask;
     var title = t.title;
-    return '<article class="card" tabindex="0" role="button" data-open="' + p.id + '" aria-label="' + fmt(d.card_aria, { title: title }) + '" style="animation-delay:' + Math.min(i, 8) * 40 + 'ms">' +
+    return '<a class="card" href="products/' + p.id + '/" aria-label="' + fmt(d.card_aria, { title: title }) + '" style="animation-delay:' + Math.min(i, 8) * 40 + 'ms">' +
       '<div class="card__media">' +
         '<img src="' + p.dir + "01.webp" + '" alt="' + t.alt + '" width="720" height="900" loading="lazy" decoding="async">' +
         '<span class="badge badge--qty"><i></i>' + fmt(d.card_qty, { n: num(p.qty) }) + "</span>" +
@@ -431,13 +431,13 @@
         '<div class="card__tags"><span class="tag">' + sizes + "</span><span class=\"tag\">" + d.tag_flex + "</span></div>" +
         '<div class="card__foot"><span>' + d.card_view + '</span><span class="card__arrow" aria-hidden="true">→</span></div>' +
       "</div>" +
-    "</article>";
+    "</a>";
   }
 
   function bagsCardHTML(i) {
     var d = L();
     var words = d.bags_card_words.map(function (w) { return "<span>" + w + "</span>"; }).join("");
-    return '<article class="card card--bags" tabindex="0" role="button" data-open="bags" aria-label="' + d.bags_card_title + '" style="animation-delay:' + Math.min(i, 8) * 40 + 'ms">' +
+    return '<a class="card card--bags" href="products/bags/" aria-label="' + d.bags_card_title + '" style="animation-delay:' + Math.min(i, 8) * 40 + 'ms">' +
       '<div class="bags-cover">' +
         '<span class="badge badge--ondark" style="position:absolute;top:12px;right:12px">' + d.bags_card_chip + "</span>" +
         '<div class="bags-cover__words" aria-hidden="true">' + words + "</div>" +
@@ -449,7 +449,7 @@
         '<div class="card__tags"><span class="tag">' + d.bags_card_tag1 + '</span><span class="tag">' + d.bags_card_tag2 + "</span></div>" +
         '<div class="card__foot"><span>' + d.bags_card_foot + '</span><span class="card__arrow" aria-hidden="true">→</span></div>' +
       "</div>" +
-    "</article>";
+    "</a>";
   }
 
   function renderGrid() {

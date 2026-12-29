@@ -61,3 +61,18 @@
 ## 免责声明
 
 本站为独立第三方库存批发信息展示，所提及品牌名称仅用于描述商品款式，与各品牌方无任何关联；商品为库存尾单及高版本复刻，非品牌官方正品。
+
+## 产品详情页（Products）
+
+- 盒装品牌短袖 280–300g 重磅 / Boxed Luxury Tees · 280–300gsm（10,000 件现货）: https://jiawk599-gif.github.io/jwstock/products/boxed-luxury-tees/
+- BAPE 迷彩鲨鱼头全拉链卫衣 / BAPE Camo Shark Full-Zip Hoodie（500 件现货）: https://jiawk599-gif.github.io/jwstock/products/bape-hoodies/
+- Carhartt Detroit 夹克 · 4 色 / Carhartt Detroit Jacket · 4 Colours（500 件现货）: https://jiawk599-gif.github.io/jwstock/products/carhartt-jackets/
+- 克罗心十字贴片牛仔裤 / Chrome Hearts Cross-Patch Jeans（460 件现货）: https://jiawk599-gif.github.io/jwstock/products/chrome-hearts-jeans/
+- AMIRI 印花短袖 · 16 款配色 / AMIRI Graphic Tee · 16 Colourways（10,000 件现货）: https://jiawk599-gif.github.io/jwstock/products/amiri-tees/
+- AMIRI 字母刺绣连帽卫衣 / AMIRI Embroidered Hoodie（500 件现货）: https://jiawk599-gif.github.io/jwstock/products/amiri-hoodies/
+- 克罗心马蹄十字印花短袖 / Chrome Hearts Horseshoe Cross Tee（1,000 件现货）: https://jiawk599-gif.github.io/jwstock/products/chrome-hearts-tees/
+- 巴黎世家 Logo 夹克 + 伞兵裤套装 / Balenciaga Logo Bomber + Parachute Pants Set（900 件现货）: https://jiawk599-gif.github.io/jwstock/products/balenciaga-set/
+- 克罗心格纹羊皮贴片中裤 / Chrome Hearts Plaid Shorts · Sheepskin Patch（100 件现货）: https://jiawk599-gif.github.io/jwstock/products/chrome-hearts-shorts/
+- 拉夫劳伦小马刺绣休闲裤 / Polo Ralph Lauren Pony Sweatpants（500 件现货）: https://jiawk599-gif.github.io/jwstock/products/polo-pants/
+- 大牌箱包 · 配饰 / Luxury Bags & Accessories: https://jiawk599-gif.github.io/jwstock/products/bags/
+- 全部现货目录 / All Products: https://jiawk599-gif.github.io/jwstock/products/
